@@ -1,5 +1,4 @@
-
-![lithuania-ga535faaba_1280](https://github.com/user-attachments/assets/d40e6525-8e4f-4c23-b8c6-f3f33a69a52c)
+<img src="https://github.com/user-attachments/assets/d40e6525-8e4f-4c23-b8c6-f3f33a69a52c" data-canonical-src="lithuania-ga535faaba_1280" width="300" height="200"/>
 
 # Description
 
@@ -34,3 +33,8 @@ login data and uses Firebase Firestore cloud storage to read and write other dat
 adapters, navigation arguments and Data Store are also implemented in the app.
 
 # Images
+<img src="https://github.com/user-attachments/assets/1c00a44d-c76e-4526-9063-9ce0748ab780" data-canonical-src="1000015552" width="250" height="400"/>
+<img src="https://github.com/user-attachments/assets/0a15eac2-82ef-4017-bbd4-51a1799493cc" data-canonical-src="1000015555" width="250" height="400"/>
+<img src="https://github.com/user-attachments/assets/c43d91a8-432e-4485-a9bf-a3ac90cdf633" data-canonical-src="1000015553" width="250" height="400"/>
+<img src="https://github.com/user-attachments/assets/ca30a919-0791-40f7-843a-afbf69809f9a" data-canonical-src="1000015554" width="250" height="400"/>
+
