@@ -1,3 +1,6 @@
+
+![lithuania-ga535faaba_1280](https://github.com/user-attachments/assets/d40e6525-8e4f-4c23-b8c6-f3f33a69a52c)
+
 # Description
 
 Lithuanian Learning App is an android app that helps people, that understand English and have
@@ -29,3 +32,5 @@ It is written in Kotlin programming language (version 1.8.0). This applicationâ€
 version is 21 and target Sdk version is 33. Application uses Firebase database for storing userâ€™s
 login data and uses Firebase Firestore cloud storage to read and write other data. View models,
 adapters, navigation arguments and Data Store are also implemented in the app.
+
+# Images
