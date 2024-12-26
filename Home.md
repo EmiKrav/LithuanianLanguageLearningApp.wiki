@@ -38,3 +38,8 @@ adapters, navigation arguments and Data Store are also implemented in the app.
 <img src="https://github.com/user-attachments/assets/c43d91a8-432e-4485-a9bf-a3ac90cdf633" data-canonical-src="1000015553" width="250" height="400"/>
 <img src="https://github.com/user-attachments/assets/ca30a919-0791-40f7-843a-afbf69809f9a" data-canonical-src="1000015554" width="250" height="400"/>
 
+<img src="https://github.com/user-attachments/assets/a340e31f-1c51-4ca9-b16b-bcaa12422b4a" data-canonical-src="1000015556" width="250" height="400"/>
+<img src="https://github.com/user-attachments/assets/c99ee28f-d4fd-46f2-bb64-f35df0447a08" data-canonical-src="1000015557" width="250" height="400"/>
+<img src="https://github.com/user-attachments/assets/0f68df25-9f6d-44cc-b254-4f8dcde5cc93" data-canonical-src="1000015559" width="250" height="400"/>
+<img src="https://github.com/user-attachments/assets/76733644-802b-4686-b431-dfaea1b8783f" data-canonical-src="1000015561" width="250" height="400"/>
+
