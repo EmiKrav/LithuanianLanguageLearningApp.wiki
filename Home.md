@@ -1,0 +1,31 @@
+# Description
+
+Lithuanian Learning App is an android app that helps people, that understand English and have
+some understanding of Lithuanian language to learn Lithuanian words, while doing easy exercises.
+App’s design is simple, to emulate studying from a notebook and help users concentrate on learning
+and not tire out their eyes. The app requires you to register with an email, but you can delete your
+account any time you want, from a settings screen. After logging in users can learn new words,
+from pre-established data. There are multiple words to learn, that can be sorted by their
+topic/context in which they are used. Each word has an English translation, that can be hidden and
+shuffled randomly to simplify learning process. Users can also add their own words, they want to
+learn, and remove them if they wish. Each user can see their added words and check the alphabet to
+remember how to spell some letters. After learning users can check how well they know them in
+two types of exercises: multiple choice and typing. Multiple choice exercise gives you a word in
+Lithuanian and wants you to choose correct translation from 4 words, three of which are randomly
+selected from a data pool. When you answer correctly it lets you to proceed to next word until you
+have completed an exercise. Typing exercise shows you a word in English and lets you type
+Lithuanian translation. If you have correctly typed the answer, the exercise will be done, and you
+can try it again with another word. If you have made a mistake, it will show you the part of the
+word you typed correctly until you made mistake and you can try typing again, until you write it
+correctly. After completing multiple choice completion progress is updated and displayed in the
+main screen. Progress and settings can be restarted any time.
+
+# Technologies
+This application (version 1.0) was developed with Android Studio Software (version Electric Eel |
+2022.1.1 Patch 1, Build #AI-221.6008.13.2211.9514443, built on January 21, 2023, Runtime
+version: 11.0.15+0-b2043.56-9505619 amd64, VM: OpenJDK 64-Bit Server VM by JetBrains
+s.r.o..)
+It is written in Kotlin programming language (version 1.8.0). This application’s min Android Sdk
+version is 21 and target Sdk version is 33. Application uses Firebase database for storing user’s
+login data and uses Firebase Firestore cloud storage to read and write other data. View models,
+adapters, navigation arguments and Data Store are also implemented in the app.
